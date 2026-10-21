@@ -225,6 +225,29 @@ const techStacks = [
         "Terraform IaC with validated config and 4/4 unittest cases passing",
       ],
     },
+    {
+      id: "marketing-automation",
+      Title: "AI Marketing Automation System",
+      Description:
+        "Ten n8n workflows that automate a SaaS marketing team's lifecycle emails, review analysis, competitor watch, AI agents and reporting — code decides and calculates, AI writes, and every AI output is checked.",
+      Img: "",
+      Link: "",
+      Github: "Private",
+      TechStack: [
+        "n8n",
+        "OpenAI",
+        "AI Agents",
+        "Slack",
+        "Google Sheets",
+        "PostgreSQL",
+      ],
+      Features: [
+        "Lifecycle upgrade nudges with rule-based segments and AI-written, QA-checked emails",
+        "App Store review intelligence on real public reviews with grouped churn alerts",
+        "Insights, content and experimentation AI agents behind code gates and number guards",
+        "Error handler workflow and nightly n8n → GitHub backup",
+      ],
+    },
   ];
 
   // Sample Case Studies data (for testing - replace with Supabase data later)

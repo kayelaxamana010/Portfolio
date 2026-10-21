@@ -41,7 +41,7 @@ This is my personal portfolio website built to showcase my professional work as 
 4. **Contact** - Direct email integration
 
 ### 🚀 **Projects**
-Four portfolio projects with dedicated detail pages matching the site theme (light/dark mode, Poppins typography, glassmorphic cards):
+Five portfolio projects with dedicated detail pages matching the site theme (light/dark mode, Poppins typography, glassmorphic cards):
 
 | Project | Route | Summary |
 |---------|-------|---------|
@@ -49,8 +49,9 @@ Four portfolio projects with dedicated detail pages matching the site theme (lig
 | **Domain Monitoring Automation** | `/project/domain-monitor` | End-to-end domain expiry monitoring for 64 domains across multiple registrars — WhoisXML API, Google Apps Script, Sheets, Grafana, and Slack alerting |
 | **AI-Powered Member Performance Evaluation** | `/project/ai-performance-eval` | Output-based scoring from Jira and Slack artifacts via n8n and Claude API — replaces activity tracking with monthly AI-generated evaluations |
 | **Daily Date Slack Bot** | `/project/daily-date-slack-bot` | Serverless weekday morning bot posting Asia/Manila date to Slack — EventBridge Lambda, Terraform IaC, SSM-secured webhooks, unit tests, and project evidence screenshots |
+| **AI Marketing Automation System** | `/project/marketing-automation` | Ten n8n workflows for a freemium SaaS marketing team — lifecycle emails, App Store review intelligence, competitor pricing watch, three AI agents (insights, content, experimentation), funnel and cross-channel reports, with code-first guardrails |
 
-Each project page includes metrics, architecture overview, key features, tech stack, and role summary. The Daily Date Slack Bot page also includes a **Project Evidence** gallery (Slack mockup, code + tests, Terraform validate) with fullscreen modal preview. Projects merge with Supabase data when configured, with local sample data as fallback.
+Each project page includes metrics, architecture overview, key features, tech stack, and role summary. The Daily Date Slack Bot page also includes a **Project Evidence** gallery (Slack mockup, code + tests, Terraform validate) with fullscreen modal preview. The AI Marketing Automation System page shows every n8n workflow canvas plus Slack screenshots, all clickable for a fullscreen view. Projects merge with Supabase data when configured, with local sample data as fallback.
 
 ### 🏆 **Certificates**
 Thirteen certificates in the interactive gallery (PNG preview with full-screen modal; PDF assets stored in `public/`):
@@ -141,7 +142,8 @@ Portfolio_V5/
 │   ├── *-certificate.png                   # Certificate thumbnails
 │   ├── *-certificate.pdf                   # Certificate PDFs
 │   ├── daily-date-*.png                    # Daily Date Slack Bot evidence screenshots
-│   └── daily-date-slack-bot-portfolio.pdf  # Daily Date Slack Bot write-up (optional asset)
+│   ├── daily-date-slack-bot-portfolio.pdf  # Daily Date Slack Bot write-up (optional asset)
+│   └── marketing-automation-*.jpg          # AI Marketing Automation workflow + Slack screenshots
 ├── src/
 │   ├── components/
 │   │   ├── Background.jsx                  # Animated background
@@ -161,6 +163,7 @@ Portfolio_V5/
 │   │   ├── ProjectDomainMonitor.jsx        # Domain Monitoring Automation
 │   │   ├── ProjectAIPerformanceEval.jsx    # AI Performance Evaluation System
 │   │   ├── ProjectDailyDateSlackBot.jsx    # Daily Date Slack Bot
+│   │   ├── ProjectMarketingAutomation.jsx  # AI Marketing Automation System
 │   │   ├── CaseStudySSL.jsx                # SSL case study
 │   │   ├── CaseStudyServiceNow.jsx
 │   │   ├── CaseStudyPowerBI.jsx
@@ -296,7 +299,7 @@ Code quality and consistency rules.
 - [x] Animated welcome screen
 - [x] Tech Stack updates (n8n, Claude, Claude Code icons)
 - [x] Certificate gallery expansion (13 certificates, PNG + PDF assets)
-- [x] Dedicated project detail pages (Defguard, Domain Monitor, AI Performance Eval, Daily Date Slack Bot)
+- [x] Dedicated project detail pages (Defguard, Domain Monitor, AI Performance Eval, Daily Date Slack Bot, AI Marketing Automation)
 - [ ] Blog section
 - [ ] Contact form with backend
 - [ ] Multilingual support
