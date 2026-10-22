@@ -76,7 +76,7 @@ export default function ProjectPageShell({
             ) : null}
           </h1>
           <div className="mt-3 h-1 w-28 rounded-full bg-gradient-to-r from-light-accent via-light-accent-secondary to-pink-500 dark:from-dark-accent dark:via-dark-accent-secondary dark:to-pink-400" />
-          <p className="mt-5 max-w-3xl text-light-text-secondary dark:text-dark-text-secondary leading-relaxed">
+          <p className="mt-5 text-justify text-light-text-secondary dark:text-dark-text-secondary leading-relaxed">
             {description}
           </p>
           {badges.length > 0 && (

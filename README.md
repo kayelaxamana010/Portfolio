@@ -41,7 +41,7 @@ This is my personal portfolio website built to showcase my professional work as 
 4. **Contact** - Direct email integration
 
 ### 🚀 **Projects**
-Five portfolio projects with dedicated detail pages matching the site theme (light/dark mode, Poppins typography, glassmorphic cards):
+Six portfolio projects with dedicated detail pages matching the site theme (light/dark mode, Poppins typography, glassmorphic cards):
 
 | Project | Route | Summary |
 |---------|-------|---------|
@@ -50,8 +50,9 @@ Five portfolio projects with dedicated detail pages matching the site theme (lig
 | **AI-Powered Member Performance Evaluation** | `/project/ai-performance-eval` | Output-based scoring from Jira and Slack artifacts via n8n and Claude API — replaces activity tracking with monthly AI-generated evaluations |
 | **Daily Date Slack Bot** | `/project/daily-date-slack-bot` | Serverless weekday morning bot posting Asia/Manila date to Slack — EventBridge Lambda, Terraform IaC, SSM-secured webhooks, unit tests, and project evidence screenshots |
 | **AI Marketing Automation System** | `/project/marketing-automation` | Ten n8n workflows for a freemium SaaS marketing team — lifecycle emails, App Store review intelligence, competitor pricing watch, three AI agents (insights, content, experimentation), funnel and cross-channel reports, with code-first guardrails |
+| **Voice Note → Email Draft** | `/project/voice-note-to-email` | n8n workflow that turns an executive's voice note into an email in their own voice — Whisper transcription, Claude extract/draft/fact-check, code safety checks on names and numbers, Slack Approve/Discard, and Gmail Drafts (never auto-sent) |
 
-Each project page includes metrics, architecture overview, key features, tech stack, and role summary. The Daily Date Slack Bot page also includes a **Project Evidence** gallery (Slack mockup, code + tests, Terraform validate) with fullscreen modal preview. The AI Marketing Automation System page shows every n8n workflow canvas plus Slack screenshots, all clickable for a fullscreen view. Projects merge with Supabase data when configured, with local sample data as fallback.
+Each project page opens with a full-width, justified description under the title, and includes metrics, architecture overview, key features, tech stack, and role summary. The Daily Date Slack Bot page also includes a **Project Evidence** gallery (Slack mockup, code + tests, Terraform validate) with fullscreen modal preview. The AI Marketing Automation System page shows every n8n workflow canvas plus Slack screenshots, all clickable for a fullscreen view. The Voice Note → Email Draft page shows the n8n canvas and each of its five stages, plus a live run paused at the Slack review step. Projects merge with Supabase data when configured, with local sample data as fallback.
 
 ### 🏆 **Certificates**
 Thirteen certificates in the interactive gallery (PNG preview with full-screen modal; PDF assets stored in `public/`):
@@ -143,7 +144,8 @@ Portfolio_V5/
 │   ├── *-certificate.pdf                   # Certificate PDFs
 │   ├── daily-date-*.png                    # Daily Date Slack Bot evidence screenshots
 │   ├── daily-date-slack-bot-portfolio.pdf  # Daily Date Slack Bot write-up (optional asset)
-│   └── marketing-automation-*.jpg          # AI Marketing Automation workflow + Slack screenshots
+│   ├── marketing-automation-*.jpg          # AI Marketing Automation workflow + Slack screenshots
+│   └── voice-note-*.png                    # Voice Note → Email Draft workflow screenshots
 ├── src/
 │   ├── components/
 │   │   ├── Background.jsx                  # Animated background
@@ -153,7 +155,7 @@ Portfolio_V5/
 │   │   ├── DarkModeToggle.jsx              # Theme switcher
 │   │   ├── Navbar.jsx                      # Navigation bar
 │   │   ├── ProjectDetail.jsx               # Generic project detail page
-│   │   ├── ProjectPageShell.jsx            # Shared project page layout
+│   │   ├── ProjectPageShell.jsx            # Shared project page layout (breadcrumb, title, full-width justified description, badges)
 │   │   └── TechStackIcon.jsx               # Tech stack icons
 │   ├── Pages/
 │   │   ├── Home.jsx                        # Landing section
@@ -164,6 +166,7 @@ Portfolio_V5/
 │   │   ├── ProjectAIPerformanceEval.jsx    # AI Performance Evaluation System
 │   │   ├── ProjectDailyDateSlackBot.jsx    # Daily Date Slack Bot
 │   │   ├── ProjectMarketingAutomation.jsx  # AI Marketing Automation System
+│   │   ├── ProjectVoiceNoteEmail.jsx       # Voice Note → Email Draft
 │   │   ├── CaseStudySSL.jsx                # SSL case study
 │   │   ├── CaseStudyServiceNow.jsx
 │   │   ├── CaseStudyPowerBI.jsx
@@ -299,7 +302,7 @@ Code quality and consistency rules.
 - [x] Animated welcome screen
 - [x] Tech Stack updates (n8n, Claude, Claude Code icons)
 - [x] Certificate gallery expansion (13 certificates, PNG + PDF assets)
-- [x] Dedicated project detail pages (Defguard, Domain Monitor, AI Performance Eval, Daily Date Slack Bot, AI Marketing Automation)
+- [x] Dedicated project detail pages (Defguard, Domain Monitor, AI Performance Eval, Daily Date Slack Bot, AI Marketing Automation, Voice Note → Email Draft)
 - [ ] Blog section
 - [ ] Contact form with backend
 - [ ] Multilingual support

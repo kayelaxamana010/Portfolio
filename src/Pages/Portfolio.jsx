@@ -248,6 +248,29 @@ const techStacks = [
         "Error handler workflow and nightly n8n → GitHub backup",
       ],
     },
+    {
+      id: "voice-note-to-email",
+      Title: "Voice Note → Email Draft",
+      Description:
+        "n8n workflow that turns an executive's voice note into an email in their own voice — Whisper transcribes, Claude extracts, drafts and fact-checks, code verifies every name and number, and nothing is sent without a Slack approval.",
+      Img: "",
+      Link: "",
+      Github: "Private",
+      TechStack: [
+        "n8n",
+        "Claude",
+        "OpenAI Whisper",
+        "Slack",
+        "Gmail API",
+        "n8n Data Tables",
+      ],
+      Features: [
+        "Form and webhook intake with fingerprint-based duplicate check before any AI runs",
+        "Haiku extracts facts, Sonnet drafts in the executive's style, Haiku fact-checks",
+        "Code safety checks on names, numbers, days and promises, with [CONFIRM] placeholders",
+        "Slack Approve / Discard checkpoint; approved drafts saved to Gmail Drafts, never sent",
+      ],
+    },
   ];
 
   // Sample Case Studies data (for testing - replace with Supabase data later)
