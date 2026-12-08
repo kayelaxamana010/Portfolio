@@ -3,45 +3,110 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/png" href="/Photo.jpg" />
   <title>Katherine Laxamana | IT Professional & DevOps Engineer</title>
-  <meta name="description" content="Personal portfolio of Katherine Laxamana - IT Professional specializing in AI automation, DevOps, and cloud infrastructure." />
-  <meta name="keywords" content="IT Professional, DevOps, AI Automation, Cloud Infrastructure, Portfolio" />
-  <meta name="author" content="Katherine Laxamana" />
-
-  <!-- Structured Data JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "itemListElement": [
-      {
-        "@type": "SiteNavigationElement",
-        "name": "Home",
-        "url": "https://kslportfolio.vercel.app/#Home"
-      },
-      {
-        "@type": "SiteNavigationElement",
-        "name": "About",
-        "url": "https://kslportfolio.vercel.app/#About"
-      },
-      {
-        "@type": "SiteNavigationElement",
-        "name": "Portfolio",
-        "url": "https://kslportfolio.vercel.app/#Portfolio"
-      },
-      {
-        "@type": "SiteNavigationElement",
-        "name": "Contact",
-        "url": "https://kslportfolio.vercel.app/#Contact"
-      }
-    ]
-  }
-  </script>
+  <meta name="description" content="Katherine Laxamana, DevOps engineer and AI automation specialist. I build automations and pipelines that do the boring part." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=27" />
 </head>
+<body data-page="home">
+  <main id="top">
 
-<body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap">
+      <span class="status"><img src="/assets/Photo.jpg" alt="" /><span class="dot"></span> Open to automation work &amp; good problems</span>
+      <h1 class="two-tone">
+        <span class="muted"><span class="word"><span>Katherine</span></span> <span class="word"><span style="animation-delay:.08s">Laxamana.</span></span></span>
+        <span class="word"><span style="animation-delay:.18s">I&nbsp;automate</span></span>
+        <span class="word"><span style="animation-delay:.26s">the&nbsp;boring&nbsp;part.</span></span>
+      </h1>
+      <div class="hero-foot">
+        <p><b>IT graduate turned <span class="rotator" id="rotator"><span>DevOps Engineer</span></span></b><br />I care about the edge cases, the runbooks, and shipping automations that genuinely give someone their afternoon back.</p>
+        <div class="hero-stats">
+          <div><strong id="n-projects">06</strong><span>Projects</span></div>
+          <div><strong id="n-cases">03</strong><span>Case studies</span></div>
+          <div><strong id="n-certs">13</strong><span>Certificates</span></div>
+        </div>
+      </div>
+      <div class="marquee" aria-label="Tools I use"><div class="marquee-track" id="marquee"></div></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about wrap" id="about">
+      <h2 class="two-tone sm reveal"><span class="muted">Who's behind it.</span>Systems that run themselves.</h2>
+      <div class="about-grid">
+        <figure class="portrait reveal">
+          <img src="/assets/Photo.jpg" alt="Katherine Laxamana" loading="lazy" />
+          <figcaption class="badge"><b>Katherine Laxamana</b>DevOps · AI Automation · Manila, PH</figcaption>
+        </figure>
+        <div class="about-copy reveal">
+          <p class="lead">I'm an Information Technology graduate specializing in AI automation. <span class="muted">I design seamless automation experiences and ship reliable, high-impact solutions on every project.</span></p>
+          <blockquote>"Leveraging AI as a professional tool, not a replacement."<span>How I work</span></blockquote>
+          <ul class="focus">
+            <li><i style="background:var(--purple)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7Z"/></svg></i>AI Automation</li>
+            <li><i style="background:var(--orange)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></i>DevOps &amp; IaC</li>
+            <li><i style="background:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/></svg></i>Workflow Design</li>
+            <li><i style="background:var(--brown)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></i>Cloud &amp; Security</li>
+          </ul>
+          <div class="about-actions">
+            <a class="pill dark" href="https://drive.google.com/drive/folders/13hDw5wVVnvNCC6DNwx-7jk0fy2vRQ4Q0" target="_blank" rel="noopener">Download CV ↓</a>
+            <a class="pill line" href="#work">View projects →</a>
+            <a class="pill line" href="https://github.com/kayelaxamana010" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="pill line" href="https://www.linkedin.com/in/katherine-laxamana/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (stacked panels) ============ -->
+    <section class="work" id="work">
+      <div class="work-head wrap reveal">
+        <h2 class="two-tone center"><span class="muted">What I ship.</span>Work that runs itself.</h2>
+        <p>Six automations in production or built end to end, covering security audits, monitoring, AI agents and bots.</p>
+      </div>
+      <div class="stage-wrap" id="stage-wrap">
+        <div class="stage"><div class="stack" id="stack"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ CASE STUDIES ============ -->
+    <section class="cases wrap" id="cases">
+      <div class="cases-head reveal">
+        <h2 class="two-tone sm"><span class="muted">Real incidents.</span>Written up properly.</h2>
+        <p>Step by step, verified, and always with a rollback plan, so the next person on call doesn't have to guess.</p>
+      </div>
+      <div class="case-list reveal" id="case-list"></div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="certs wrap" id="certs">
+      <h2 class="two-tone sm reveal"><span class="muted">Proof I did</span>the homework.</h2>
+      <div class="cert-field" id="cert-field"></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact wrap" id="contact">
+      <h2 class="two-tone center reveal"><span class="muted">Let's</span>talk.</h2>
+      <p class="reveal">Got a process that eats your team's week? Send it over. I'll automate the boring parts and leave a runbook behind.</p>
+      <div class="contact-actions reveal">
+        <a class="pill dark" href="https://mail.google.com/mail/?view=cm&fs=1&to=td.katherine.laxamana@gmail.com" target="_blank" rel="noopener">Email me →</a>
+        <a class="pill line" href="https://www.linkedin.com/in/katherine-laxamana/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="pill line" href="https://github.com/kayelaxamana010" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="pill line" href="https://drive.google.com/drive/folders/13hDw5wVVnvNCC6DNwx-7jk0fy2vRQ4Q0" target="_blank" rel="noopener">Download CV ↓</a>
+      </div>
+    </section>
+
+    <footer class="foot wrap">
+      <span>© 2026 Katherine Laxamana</span>
+      <span>Made with <svg class="made-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="coffee"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg> and too many cron jobs</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+
+  <script src="/data.js?v=27"></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="/chrome.js?v=27"></script>
+  <script src="/main.js?v=27"></script>
 </body>
 </html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project | Katherine Laxamana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=27" />
+</head>
+<body data-page="detail">
+  <main id="top">
+    <article class="dp wrap" id="dp"></article>
+    <footer class="foot wrap">
+      <span>© 2026 Katherine Laxamana</span>
+      <span>Made with <svg class="made-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="coffee"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg> and too many cron jobs</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+
+  <script src="/data.js?v=27"></script>
+  <script>
+    /* Decide which rail icon to highlight before chrome.js builds the rail. */
+    document.body.dataset.rail = new URLSearchParams(location.search).has("case") ? "#cases" : "#work";
+  </script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="/chrome.js?v=27"></script>
+  <script src="/project.js?v=27"></script>
+</body>
+</html>
